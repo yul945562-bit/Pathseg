@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+model/cache/
+**/model/cache/
+**/.cache/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+auth.json
+*.key
+*.pem
+
+# Local data, checkpoints, and generated outputs
+dataset/
+datasets/
+data/
+runs/
+outputs/
+output/
+logs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.pkl
+*.npy
+
+# Large pathology image formats
+*.svs
+*.tif
+*.tiff
+*.ndpi
+*.mrxs
+
+# System files
+.DS_Store
+__MACOSX/
